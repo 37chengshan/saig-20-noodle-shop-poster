@@ -1,0 +1,31 @@
+{
+  "name": "item20-store-posters",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev:api": "node service/server.mjs",
+    "dev:web": "vite --host 127.0.0.1 --port 3050",
+    "dev": "node service/server.mjs",
+    "build": "tsc --noEmit && vite build",
+    "start": "node service/server.mjs",
+    "artwork": "node scripts/generate-artwork.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check": "npm run test && npm run build"
+  },
+  "dependencies": {
+    "kubai-icons-react": "^0.23.1",
+    "pdf-lib": "^1.17.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "sharp": "^0.34.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "^5.8.2",
+    "vite": "^6.3.2"
+  }
+}

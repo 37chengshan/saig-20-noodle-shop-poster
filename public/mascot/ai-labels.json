@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "file": "orders/item50-review-poster/public/mascot/idle.webp",
+      "filename": "idle.webp",
+      "explicit": true,
+      "explicit_label": "AI生成 · SAIG",
+      "implicit": true,
+      "standard": "GB 45438-2025",
+      "producer": "晴晴工作室",
+      "produce_id": "PROD-20261218T054246Z-1DDEA251",
+      "sha256": "09438a53c20b0a1106a081b31c06337e03f33cf98c9e56dc915d48df6c935cbb"
+    }
+  ]
+}

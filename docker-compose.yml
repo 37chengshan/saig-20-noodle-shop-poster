@@ -1,0 +1,15 @@
+services:
+  store-posters:
+    build: .
+    ports:
+      - "${PORT:-3052}:3052"
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "3052"
+      LLM_BASE_URL: "${LLM_BASE_URL:-https://amr-link.open-design.ai/v1}"
+      LLM_MODEL: "${LLM_MODEL:-deepseek-v4.1-flash-eco}"
+      LLM_API_KEY: "${LLM_API_KEY:-}"
+      OPENDESIGN_API_KEY: "${OPENDESIGN_API_KEY:-}"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
