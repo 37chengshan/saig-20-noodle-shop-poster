@@ -1,0 +1,35 @@
+{
+  "id": "20-noodle-poster",
+  "name": "鱼籽炸酱面海报",
+  "orderNo": "20",
+  "subtitle": "制作印刷海报和六篇门店图文",
+  "kubaiIcon": "sparkles",
+  "oklchHue": 72,
+  "panel": "海报与图文",
+  "placeholder": "这次想突出什么口味或卖点？",
+  "stagePresence": "mascot+orb",
+  "defaultPanelWidth": 620,
+  "panelDefaultOpen": true,
+  "composerCapabilities": {
+    "imagePasteAndDrop": true,
+    "fileImportAccept": [
+      ".csv",
+      ".txt",
+      ".png",
+      ".jpg",
+      ".webp"
+    ],
+    "voiceInput": true
+  },
+  "quickStarters": [
+    {
+      "prompt": "突出鱼籽的口感，写一个短标题和六篇不同角度的短文，不编价格。",
+      "label": "填入示例",
+      "actionType": "prompt"
+    }
+  ],
+  "rightCanvasComponent": "20-noodle-poster",
+  "redlines": [
+    "只写草稿，不代替用户确认，不泄露个人信息。"
+  ]
+}

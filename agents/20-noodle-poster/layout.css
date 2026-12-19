@@ -1,0 +1,375 @@
+.noodle-options {
+  padding: 16px 18px 10px;
+  flex: none;
+  min-width: 0;
+  color: inherit;
+  max-height: 44dvh;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.noodle-looks,
+.noodle-palette,
+.noodle-copy label,
+.noodle-palette label,
+.noodle-top,
+.noodle-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.noodle-looks {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.noodle-looks button {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: inherit;
+  background: transparent;
+  padding: 6px 3px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+}
+.noodle-looks button[aria-pressed="true"] {
+  border-color: #a4a4ab;
+  background: #8881;
+}
+.mini-poster {
+  position: relative;
+  display: block;
+  width: min(100%, 68px);
+  aspect-ratio: 1/1.36;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 2px 7px #1112;
+  background: white;
+}
+.mini-poster img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.mini-1 {
+  background: #192124;
+}
+.mini-1 img {
+  height: 60%;
+  object-position: 50% 74%;
+}
+.mini-1 i,
+.mini-2 i,
+.mini-3 i {
+  position: absolute;
+  left: 10%;
+  width: 50%;
+  height: 5%;
+  background: #fbca73;
+  bottom: 23%;
+}
+.mini-1 i:last-child,
+.mini-2 i:last-child {
+  bottom: 14%;
+  width: 70%;
+}
+.mini-2 img {
+  object-position: 50% 75%;
+  transform: scale(1.7);
+  transform-origin: 50% 63%;
+}
+.mini-2 i {
+  background: #fff;
+  width: 80%;
+  height: 21%;
+  bottom: 8%;
+}
+.mini-2 i:last-child {
+  background: #ac2524;
+  height: 4%;
+  left: 16%;
+  width: 46%;
+}
+.mini-3 {
+  background: #f8efd9;
+  border: 3px double #ac4343;
+}
+.mini-3 img {
+  height: 62%;
+  top: 22%;
+  object-position: 50% 69%;
+}
+.mini-3 i {
+  top: 10%;
+  left: 16%;
+  width: 68%;
+  background: #9b3026;
+}
+.mini-3 i:last-child {
+  top: 89%;
+  height: 2%;
+}
+.noodle-palette {
+  margin: 9px 0 6px;
+}
+.noodle-palette button {
+  padding: 3px;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background: none;
+}
+.noodle-palette button[aria-pressed="true"] {
+  border-color: currentColor;
+}
+.noodle-palette button span {
+  display: block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 4px solid var(--tone);
+}
+.noodle-palette label,
+.noodle-copy label {
+  font-size: 12px;
+  white-space: nowrap;
+}
+.noodle-palette input {
+  width: 82px;
+  accent-color: #888;
+}
+.noodle-copy {
+  display: grid;
+  gap: 5px;
+}
+.noodle-copy label {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+}
+.noodle-copy input {
+  width: 100%;
+  min-width: 0;
+  color: inherit;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 6px 9px;
+  font-size: 13px;
+}
+.noodle-tools {
+  justify-content: center;
+  flex-wrap: nowrap;
+  overflow: auto;
+  flex: none;
+  padding: 10px;
+}
+.noodle-top {
+  padding: 8px 12px;
+  flex: none;
+  justify-content: space-between;
+  white-space: nowrap;
+  overflow: auto;
+}
+.noodle-top select,
+.noodle-tools button,
+.noodle-top button,
+.noodle-tools a,
+.noodle-empty button {
+  color: inherit;
+  font: inherit;
+  background: transparent;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  padding: 6px 10px;
+  white-space: nowrap;
+}
+.noodle-empty {
+  margin: auto;
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+  font-size: 14px;
+}
+.noodle-empty svg {
+  color: #96969b;
+}
+.noodle-empty small {
+  font-size: 13px;
+  color: inherit;
+}
+.txj20-desk.artboard .txj20-stage {
+  flex: 1;
+  min-height: 0;
+  max-height: none;
+  padding: 20px;
+  container-type: size;
+}
+.artboard .txj20-stage .txj20-frame {
+  width: min(96cqw, 65cqh);
+  height: auto;
+  max-height: 96cqh;
+  aspect-ratio: 1400/1980;
+  justify-content: center;
+}
+.artboard .txj20-stage .txj20-frame img {
+  width: 100%;
+  max-height: 96cqh;
+  height: auto;
+  object-fit: contain;
+}
+.txj20-desk.artboard {
+  height: 100%;
+  min-height: 0;
+  overflow: auto;
+}
+.noodle-top select {
+  max-width: 42%;
+  text-overflow: ellipsis;
+}
+.artboard .noodle-status {
+  font-size: 12px;
+  line-height: 1.5;
+  padding: 6px 15px;
+  text-align: center;
+}
+.artboard .txj20-textarea {
+  width: 95%;
+  margin: 8px auto;
+  flex: none;
+}
+.artboard .noodle-options {
+  max-height: 38dvh;
+}
+.noodle-top button:disabled,
+.noodle-tools button:disabled {
+  opacity: 0.45;
+}
+.noodle-chat .thread {
+  padding-top: 6px;
+}
+.noodle-chat .thread-inner {
+  gap: 10px;
+}
+.noodle-chat .dock {
+  padding-top: 8px;
+}
+.noodle-chat .thread .reply p {
+  font-size: 13px;
+  line-height: 1.65;
+}
+.noodle-chat .thread .mine {
+  font-size: 13px;
+}
+.noodle-chat .thread:has(.noodle-tip) {
+  display: grid;
+  align-items: center;
+}
+.noodle-tip {
+  font-size: 13px;
+  color: inherit;
+  margin: auto;
+  opacity: 0.72;
+}
+.noodle-chat .noodle-options {
+  border-bottom: 1px solid var(--line);
+}
+.noodle-chat .stage-title small {
+  display: none;
+}
+@media (max-width: 650px) {
+  .noodle-options {
+    padding: 8px 12px;
+  }
+  .mini-poster {
+    max-width: 52px;
+  }
+  .noodle-tools {
+    justify-content: flex-start;
+  }
+  .noodle-top {
+    gap: 4px;
+  }
+  .noodle-top select {
+    max-width: 48%;
+  }
+  .noodle-chat .thread {
+    min-height: 85px;
+  }
+  .noodle-chat .noodle-options {
+    max-height: 40dvh;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .noodle-looks button:hover {
+    transform: translateY(-2px);
+  }
+  .noodle-looks button {
+    transition: transform 0.18s ease;
+  }
+  .noodle-copy {
+    animation: paper-in 0.18s ease;
+  }
+}
+
+.noodle-options .noodle-looks button {
+  height: auto;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: 5px;
+}
+.noodle-options .mini-poster {
+  width: 62px;
+  max-width: 100%;
+  height: 84px;
+}
+.noodle-palette button {
+  width: 27px;
+  height: 27px;
+  flex: none;
+}
+.noodle-options input {
+  height: 30px;
+}
+.noodle-options .noodle-palette input {
+  height: 18px;
+}
+.noodle-options .noodle-copy input {
+  font-size: 13px;
+}
+.noodle-options .noodle-looks button[aria-pressed="true"] {
+  box-shadow: 0 0 0 1px #71717a33;
+}
+.noodle-options .noodle-looks button[aria-pressed="true"]:after {
+  display: none;
+}
+.noodle-options .noodle-palette {
+  margin: 8px 0 12px;
+}
+.noodle-options .noodle-looks {
+  gap: 4px;
+}
+.noodle-options .noodle-copy {
+  gap: 6px;
+}
+@media (min-width: 901px) {
+  .shell.panel-open:has(.noodle-chat) .board {
+    flex: 0 0 var(--board-w);
+    max-width: var(--board-w);
+  }
+  .shell:has(.noodle-chat) .board {
+    transition-property: margin-left, border-color;
+  }
+  .shell .noodle-chat {
+    min-width: 280px;
+  }
+}
+@media (max-width: 650px) {
+  .noodle-options .mini-poster {
+    width: 47px;
+    height: 62px;
+  }
+  .noodle-options .noodle-looks button {
+    padding-block: 2px;
+  }
+}

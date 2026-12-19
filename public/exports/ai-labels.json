@@ -1,13 +1,59 @@
 {
-  "images": {
-    "poster-1-a2-300dpi.png": {"explicit": "AI生成", "implicit": {"tool": "original-svg-generator", "aigc": true}},
-    "poster-2-a2-300dpi.png": {"explicit": "AI生成", "implicit": {"tool": "original-svg-generator", "aigc": true}},
-    "menu-a3-300dpi.png": {"explicit": "AI生成", "implicit": {"tool": "original-svg-generator", "aigc": true}},
-    "social-1-1242x1656.png": {"explicit": "AI生成", "implicit": {"tool": "original-svg-generator", "aigc": true}},
-    "social-2-1242x1656.png": {"explicit": "AI生成", "implicit": {"tool": "original-svg-generator", "aigc": true}},
-    "social-3-1242x1656.png": {"explicit": "AI生成", "implicit": {"tool": "original-svg-generator", "aigc": true}},
-    "social-4-1242x1656.png": {"explicit": "AI生成", "implicit": {"tool": "original-svg-generator", "aigc": true}},
-    "social-5-1242x1656.png": {"explicit": "AI生成", "implicit": {"tool": "original-svg-generator", "aigc": true}},
-    "social-6-1242x1656.png": {"explicit": "AI生成", "implicit": {"tool": "original-svg-generator", "aigc": true}}
-  }
+  "standard": "GB 45438-2025",
+  "items": [
+    {
+      "path": "/photos/txj-noodle-close.webp",
+      "label": "AI辅助示意",
+      "source": "AI Assisted (item50-poster)",
+      "usage": "#17 TXJ-01"
+    },
+    {
+      "path": "/photos/txj-storefront.webp",
+      "label": "AI辅助示意",
+      "source": "AI Assisted (item50-poster)",
+      "usage": "welcome #17 + #18/#19/#21 header"
+    },
+    {
+      "path": "/photos/txj-noodle-top.webp",
+      "label": "AI辅助示意",
+      "source": "AI Assisted (item50-poster)",
+      "usage": "#17 TXJ-02"
+    },
+    {
+      "path": "/photos/txj-sides.webp",
+      "label": "AI辅助示意",
+      "source": "AI Assisted (item50-poster)",
+      "usage": "#17 TXJ-06"
+    },
+    {
+      "path": "/photos/txj-dish-03.webp",
+      "label": "AI辅助示意",
+      "source": "AI Assisted (gflow nano3)",
+      "usage": "#17 TXJ-03"
+    },
+    {
+      "path": "/photos/txj-dish-04.webp",
+      "label": "AI辅助示意",
+      "source": "AI Assisted (gflow nano3)",
+      "usage": "#17 TXJ-04"
+    },
+    {
+      "path": "/photos/txj-dish-05.webp",
+      "label": "AI辅助示意",
+      "source": "AI Assisted (gflow nano3)",
+      "usage": "#17 TXJ-05"
+    },
+    {
+      "path": "/photos/txj-dish-06.webp",
+      "label": "AI辅助示意",
+      "source": "AI Assisted (gflow nano3)",
+      "usage": "#17 TXJ-07"
+    },
+    {
+      "path": "/photos/shop-craft-800.webp",
+      "label": "AI辅助示意",
+      "source": "AI Assisted (gflow nano3)",
+      "usage": "#30 leather craft stall"
+    }
+  ]
 }
