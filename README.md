@@ -1,8 +1,17 @@
-# 陶仙居门店海报与小红书图文
+<p align="center"><img src="docs/icon.svg" width="64" alt=""></p>
+<h1 align="center">陶仙居门店海报与小红书图文</h1>
 
-[打开设计工作台](https://poster.citygenius.top/) · [全部图片及印刷文件](public/exports/)
+[打开设计工作台](https://poster.citygenius.top/) · [数命平台总站](https://hub.citygenius.top/) · [演示视频](https://c.wss.ink/f/ugjxq2199t7)（有效至 2026 年 12 月 26 日） · [架构图](docs/architecture.png)
+
+![陶仙居门店海报与小红书图文架构图](docs/architecture.png)
+
+## 多人同时访问
+
+海报和文案版本保存在当前浏览器中，同一浏览器的多个标签页可能互相覆盖。请分设备编辑，完成后及时导出。图片文字识别一次只处理一张，遇忙请稍后重试。
 
 ## 门店海报和菜单
+
+[全部图片及印刷文件](public/exports/)
 
 | 作品 | 成品尺寸 | 可编辑源稿 | 印刷文件 |
 | --- | --- | --- | --- |
@@ -36,4 +45,4 @@ bash start.sh
 
 打开[本地工作台](http://127.0.0.1:4180/studio?agent=20)。运行测试用 `npm test`，检查代码用 `npm run lint`。在线生成文案需在服务端配置 `OPENDESIGN_API_KEY`。
 
-[架构图](docs/architecture.png) · [网页](src/) · [接口](server/) · [业务模块](agents/) · [测试](test/)
+[交互架构图](docs/architecture.html) · [网页](src/) · [接口](server/) · [业务模块](agents/) · [测试](test/)
